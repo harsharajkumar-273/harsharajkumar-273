@@ -5,11 +5,11 @@
 I build collaborative applications, APIs, storage systems, and developer tools with Python, TypeScript, and C++.
 Seeking **2027 new-graduate software engineering roles**. Based in Nashville and open to relocation.
 
-[Portfolio](https://hashadev.duckdns.org/) · [LinkedIn](https://linkedin.com/in/harsharajkumar273) · [Email](mailto:harsha.raj.kumar@vanderbilt.edu)
+[Portfolio](https://hashadev.duckdns.org/) · [LinkedIn](https://linkedin.com/in/harsharajkumar273) · [Email](mailto:harsharajkumar273@gmail.com)
 
 ## Highlights
 
-- **PyTorch contributor:** two merged fixes in [C++ NCCL2 `all_gather`](https://github.com/pytorch/pytorch/pull/200585) and [`torch.unravel_index`](https://github.com/pytorch/pytorch/pull/191092), with regression tests.
+- **PyTorch contributor:** three merged fixes — the [NCCL barrier deadlock fix](https://github.com/pytorch/pytorch/pull/202783) honoring asyncOp so barrier() no longer hangs distributed training, [C++ NCCL2 `all_gather`](https://github.com/pytorch/pytorch/pull/200585), and [`torch.unravel_index`](https://github.com/pytorch/pytorch/pull/191092) — with regression tests.
 - **Shipped software:** built Amplify's Projects workspace, now available to users; co-developed Proofdesk, used by a professor to publish and update *Interactive Linear Algebra*.
 - **Published developer tool:** [codegraph-engine on npm](https://www.npmjs.com/package/codegraph-engine), with a [browser-based repository explorer](https://codegraph-eta.vercel.app/).
 
@@ -44,6 +44,10 @@ Started and maintain the engine with contributors. Added range scans that merge 
 Built a Playwright tool that compares visible success claims with API state or state after reload. Includes CLI/CI reports and a FastAPI service. Validation covers seeded bugs and third-party TodoMVC apps; large production-app validation remains future work.
 
 [Demonstrations and validation](https://github.com/harsharajkumar-273/Satya-/blob/main/docs/VALIDATION.md)
+
+### [ENGRAM](https://github.com/harsharajkumar-273/ENGRAM) — agent memory and traced tool execution
+
+TypeScript memory engine for AI agents with decay, reinforcement, contradiction handling, tiered retrieval, and traced tool execution. Benchmarks use a controlled synthetic workload.
 
 ## Experience
 
